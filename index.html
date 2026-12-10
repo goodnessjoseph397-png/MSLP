@@ -59,9 +59,9 @@
   --bg:#060606;
   --bg-2:#0d0d0d;
   --bg-deep:#040404;
-  --surface:#131313;
-  --surface-2:#1a1a1a;
-  --line:rgba(255,255,255,.09);
+  --surface:#171717;
+  --surface-2:#202020;
+  --line:rgba(255,255,255,.13);
   --line-gold:rgba(240,207,118,.4);
   --gold:#d4af37;
   --gold-soft:#d9b746;
@@ -414,7 +414,7 @@ h2.section-title{font-size:clamp(2rem,4.2vw,3.25rem);margin-bottom:18px}
 .s-card:hover{border-color:var(--line-gold);box-shadow:0 14px 34px rgba(0,0,0,.35);transform:translateY(-3px)}
 .s-illus{
   width:58px;height:58px;border-radius:14px;flex:none;display:grid;place-items:center;
-  background:linear-gradient(150deg,#1a1a1a,#131313);
+  background:linear-gradient(150deg,#202020,#171717);
   border:1px solid var(--line-gold);color:var(--gold);
 }
 .s-illus svg{width:30px;height:30px}
@@ -435,7 +435,7 @@ h2.section-title{font-size:clamp(2rem,4.2vw,3.25rem);margin-bottom:18px}
 /* ---------- Featured bot showcase ---------- */
 .bot-showcase{
   position:relative;margin:clamp(34px,4.5vw,56px) 0;
-  background:linear-gradient(165deg,#131313 0%,#0d0d0d 55%,#060606 100%);
+  background:linear-gradient(165deg,#171717 0%,#0d0d0d 55%,#060606 100%);
   border:1px solid var(--line-gold);border-radius:26px;
   padding:clamp(26px,4vw,48px);
   overflow:hidden;
@@ -597,7 +597,7 @@ h2.section-title{font-size:clamp(2rem,4.2vw,3.25rem);margin-bottom:18px}
 .training-list li svg{width:15px;height:15px;color:var(--gold);flex:none}
 .comm-body .btn{margin-top:auto}
 .comm-personal{
-  background:linear-gradient(160deg,#1a1a1a,var(--surface));
+  background:linear-gradient(160deg,#202020,var(--surface));
   border-color:var(--line-gold);justify-content:space-between;
 }
 .comm-personal .p-top{padding:30px 28px 0;display:flex;gap:18px;align-items:center}
@@ -644,7 +644,7 @@ h2.section-title{font-size:clamp(2rem,4.2vw,3.25rem);margin-bottom:18px}
   -webkit-box-shadow:0 0 0 1000px #060606 inset;-webkit-text-fill-color:var(--text);
   transition:background-color 9999s ease-in-out;
 }
-option{background:#131313;color:#f7f4ec}
+option{background:#171717;color:#f7f4ec}
 .field textarea{min-height:130px;resize:vertical}
 .field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c99d31' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
 .field .err{display:none;font-size:.76rem;color:#e8a0a0;margin-top:6px}
@@ -661,7 +661,7 @@ option{background:#131313;color:#f7f4ec}
 
 .contact-aside{display:grid;gap:20px}
 .wa-panel{
-  background:linear-gradient(155deg,#1a1a1a,var(--surface));
+  background:linear-gradient(155deg,#202020,var(--surface));
   border:1px solid var(--line-gold);border-radius:24px;padding:clamp(26px,3.5vw,36px);
   position:relative;overflow:hidden;
 }
@@ -851,6 +851,17 @@ input,select,textarea{font-size:16px} /* prevents iOS focus auto-zoom */
 
   /* perfectly straight landing: flat clean black hero, no angled photo showing through */
   .hero-bg{display:none}
+
+  /* remaining gold shines calmed on mobile */
+  .hero-kicker .dot{box-shadow:0 0 6px rgba(240,207,118,.3)}
+  .gde-monogram{box-shadow:0 8px 20px rgba(240,207,118,.12)}
+  .bot-num{box-shadow:inset 0 1px 0 rgba(243,213,122,.3)}
+  .price-tag{background:rgba(240,207,118,.06)}
+  .photo-frame{box-shadow:var(--shadow),0 0 0 5px rgba(240,207,118,.08)}
+  .btn-gold{box-shadow:0 4px 14px rgba(240,207,118,.2),inset 0 1px 0 rgba(243,213,122,.3)}
+
+  /* Telegram button: genuinely smaller pill under the full-width CTAs */
+  .hero-actions .btn-ghost{width:auto;align-self:center;min-height:40px;padding:9px 16px}
 }
 /* ===== Ultra-narrow phones: keep brand clear of the menu button ===== */
 @media(max-width:350px){
