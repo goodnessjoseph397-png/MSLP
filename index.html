@@ -833,6 +833,25 @@ input,select,textarea{font-size:16px} /* prevents iOS focus auto-zoom */
 @media (max-width:480px){
   .hero-trust{flex-direction:column;gap:9px;align-items:flex-start} /* one clean line per trust point */
 }
+/* ===== Mobile directive: calm gold, tidy buttons, hidden rail, straight hero ===== */
+@media (max-width:640px){
+  /* gold was shining too much -> calm halos on mobile only */
+  .btn-gold{box-shadow:0 4px 14px rgba(240,207,118,.2),inset 0 1px 0 rgba(243,213,122,.4)}
+  .btn-gold:hover{box-shadow:0 4px 14px rgba(240,207,118,.2),inset 0 1px 0 rgba(243,213,122,.4)}
+  .wa-float{box-shadow:0 8px 20px rgba(0,0,0,.45),0 3px 10px rgba(240,207,118,.2),inset 0 1px 0 rgba(243,213,122,.35)}
+  .wa-panel .wa-icon{box-shadow:0 6px 16px rgba(240,207,118,.18),inset 0 1px 0 rgba(243,213,122,.35)}
+
+  /* hero buttons: slimmer rhythm; Telegram button toned down (was too big/bold) */
+  .hero-actions .btn{padding:10px 14px;font-size:.7rem;letter-spacing:.08em}
+  .hero-actions .btn-ghost{font-size:.66rem;background:rgba(240,207,118,.05);border-color:rgba(240,207,118,.38);color:var(--gold-soft)}
+
+  /* no gold side rail on mobile */
+  html{scrollbar-width:none}
+  ::-webkit-scrollbar{width:0;height:0}
+
+  /* perfectly straight landing: flat clean black hero, no angled photo showing through */
+  .hero-bg{display:none}
+}
 /* ===== Ultra-narrow phones: keep brand clear of the menu button ===== */
 @media(max-width:350px){
   .brand{gap:9px}
