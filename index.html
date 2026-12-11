@@ -876,6 +876,109 @@ input,select,textarea{font-size:16px} /* prevents iOS focus auto-zoom */
 }
 
 
+
+/* ===== MSLP mobile-only alignment and spacing refinement =====
+   Desktop/tablet layouts, page structure, colours, icons and content remain untouched. */
+@media (max-width:640px){
+  html,body{max-width:100%;overflow-x:hidden}
+  img,svg{max-width:100%}
+  .wrap{width:calc(100% - 32px);max-width:100%}
+
+  /* Header: one clean horizontal line with balanced side spacing */
+  .nav-inner{width:calc(100% - 28px);gap:10px}
+  .brand{gap:9px;flex:1;min-width:0}
+  .brand-mark{width:38px;height:38px;border-radius:10px}
+  .brand-mark img{width:100%;height:100%;object-fit:contain}
+  .brand-text{min-width:0;overflow:hidden}
+  .brand-text strong{display:block;font-size:clamp(.62rem,3.15vw,.76rem);line-height:1.15;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .nav-cta{gap:8px;flex:none}
+  .hamburger{width:42px;height:42px;flex:none;border-radius:11px}
+
+  /* Consistent vertical rhythm */
+  section{padding:56px 0;scroll-margin-top:var(--nav-h)}
+  .hero{min-height:0;padding-top:calc(var(--nav-h) + 28px);padding-bottom:44px}
+  .hero-grid{gap:24px}
+  .hero-copy{min-width:0}
+  .hero-copy h1{font-size:clamp(2.05rem,9vw,3rem);line-height:1.08;letter-spacing:-.035em}
+  .hero-sub{font-size:.94rem;line-height:1.68;margin-top:16px}
+  .hero-actions{gap:10px;margin:24px 0 26px}
+  .hero-actions .btn{width:100%;min-height:46px;padding:11px 14px;font-size:.68rem;letter-spacing:.07em;line-height:1.35}
+  .hero-actions .btn-ghost{width:auto;max-width:100%;align-self:center;min-height:42px;padding:10px 16px}
+  .hero-trust{gap:9px 16px;margin-top:18px}
+  .hero-trust span{font-size:.72rem;line-height:1.45}
+  .hero-meta{gap:16px;padding-top:20px;margin-top:22px}
+  .hero-meta>div{min-width:calc(50% - 10px)}
+  .hero-meta strong{font-size:.88rem}
+  .hero-meta span{font-size:.72rem;line-height:1.45}
+  .hero-visual{gap:12px;margin-top:4px}
+  .photo-frame{border-radius:20px}
+
+  /* Existing sections/cards: preserve order and layout, improve breathing room */
+  .about-grid,.gde-grid,.comm-grid,.contact-grid{gap:28px}
+  .about-media{max-width:100%}
+  .about-body,.gde-body,.service-info{min-width:0}
+  .about-note{font-size:.82rem;line-height:1.6}
+  .pillars{gap:12px;margin-top:22px}
+  .pillar{gap:14px;padding:18px;border-radius:16px}
+  .pillar p,.service-info p{line-height:1.65}
+  .service-block,.service-block.flip{gap:18px;padding:28px 0}
+  .service-media{min-width:0}
+  .service-info h3{font-size:1.25rem;line-height:1.25}
+  .service-info p{font-size:.9rem}
+  .gde-services{gap:12px}
+  .gde-service{padding:18px}
+  .why-grid{gap:12px}
+  .why-card{padding:20px}
+  .comm-card{border-radius:18px}
+  .comm-body,.comm-personal .p-body{padding:20px}
+  .comm-personal .p-top{padding:22px 20px 0}
+  .training-list{gap:8px}
+  .training-list li{padding:10px 12px;line-height:1.45}
+  .form-card,.wa-panel,.contact-info{padding:22px;border-radius:18px}
+  .form-row{gap:0}
+  .field{margin-bottom:15px}
+  .field input,.field select,.field textarea{padding:13px 14px}
+  .field textarea{min-height:116px}
+  .contact-aside{gap:14px}
+  .footer{padding-top:48px}
+  .footer-grid{gap:24px;padding-bottom:32px}
+  .footer-bottom{gap:12px;padding:20px 0 26px}
+  .socials{gap:9px}
+  .wa-float{width:52px;height:52px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+}
+
+@media (max-width:480px){
+  .wrap{width:calc(100% - 28px)}
+  .nav-inner{width:calc(100% - 24px)}
+  .brand-mark{width:36px;height:36px}
+  .brand-text strong{font-size:clamp(.59rem,3.05vw,.7rem)}
+  section{padding:50px 0}
+  .hero{padding-top:calc(var(--nav-h) + 24px);padding-bottom:38px}
+  .hero-grid{gap:20px}
+  .hero-copy h1{font-size:clamp(1.9rem,8.8vw,2.55rem)}
+  .hero-sub{font-size:.91rem}
+  .hero-meta{gap:14px}
+  .hero-meta>div{min-width:100%}
+  .about-grid,.gde-grid,.comm-grid,.contact-grid{gap:24px}
+  .pillar,.why-card{padding:17px}
+  .service-block,.service-block.flip{padding:24px 0}
+  .comm-body,.comm-personal .p-body{padding:18px}
+  .comm-personal .p-top{padding:20px 18px 0}
+  .form-card,.wa-panel,.contact-info{padding:19px}
+  .footer-grid{gap:22px}
+}
+
+@media (max-width:360px){
+  .nav-inner{width:calc(100% - 20px);gap:7px}
+  .brand{gap:7px}
+  .brand-mark{width:33px;height:33px}
+  .brand-text strong{font-size:.58rem;letter-spacing:0}
+  .hamburger{width:40px;height:40px}
+  .hero-copy h1{font-size:1.85rem}
+  .hero-actions .btn{font-size:.64rem;padding-inline:11px}
+  .hero-actions .btn-ghost{font-size:.62rem;padding-inline:13px}
+}
+
 </style>
 </head>
 <body>
